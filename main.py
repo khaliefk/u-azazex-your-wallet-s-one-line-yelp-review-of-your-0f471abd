@@ -4,18 +4,20 @@
 import os
 import sys
 
-ENTRY = "★★☆☆☆ One star for feeding me every payday, one for $12.99/mo cloud storage full of screenshots; minus three for the 1:47 a.m. $63 mini waffle maker 'for guests' we never host."
+ENTRY = "★★☆☆☆ Started at five: minus one for $12.99/mo cloud storage full of screenshots, minus two for the 1:47 a.m. $63 mini waffle maker 'for guests' we never host. I can't zip shut over its receipt."
 
 # The load-bearing segments, in the order the review needs them:
-# the star rating, the fond payday credit, the priced forgotten
-# subscription, the timed impulse buy, and the closing sting.
+# the star rating, the five-star start, the subscription deduction,
+# the impulse-buy deduction, the closing sting, and the wallet-body
+# detail. The arithmetic audits itself: 5 - 1 - 2 = 2, the stars shown.
 STARS = "★★☆☆☆"
-FOND = "feeding me every payday"
-SUBSCRIPTION = "$12.99/mo cloud storage full of screenshots"
-IMPULSE = "1:47 a.m. $63 mini waffle maker"
+START = "Started at five"
+SUBSCRIPTION = "minus one for $12.99/mo cloud storage full of screenshots"
+IMPULSE = "minus two for the 1:47 a.m. $63 mini waffle maker"
 STING = "'for guests' we never host"
+WALLET_DETAIL = "I can't zip shut over its receipt"
 
-REQUIRED = (STARS, FOND, SUBSCRIPTION, IMPULSE, STING)
+REQUIRED = (STARS, START, SUBSCRIPTION, IMPULSE, STING, WALLET_DETAIL)
 
 
 def check(text):

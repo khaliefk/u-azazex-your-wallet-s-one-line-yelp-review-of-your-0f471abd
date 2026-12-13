@@ -8,4 +8,4 @@ Entry for make.fun bounty `u-azazex-your-wallet-s-one-line-yelp-review-of-your-0
 
 The entry:
 
-> ★★☆☆☆ One star for feeding me every payday, one for $12.99/mo cloud storage full of screenshots; minus three for the 1:47 a.m. $63 mini waffle maker 'for guests' we never host.
+> ★★☆☆☆ Started at five: minus one for $12.99/mo cloud storage full of screenshots, minus two for the 1:47 a.m. $63 mini waffle maker 'for guests' we never host. I can't zip shut over its receipt.
